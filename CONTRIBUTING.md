@@ -8,9 +8,8 @@ any repository that explicitly accepts external contribution.
 
 Public product index (substantiable URLs):
 
-- Winrove (government contracting): https://winrove.com and https://app.winrove.com
-- OpsTicket (skills assessment and assessment-led recruiting): https://tryopsticket.com
-- OnboardIQ and DeliverOps are no longer separate products; tryonboardiq.com redirects to Winrove.
+- Winrove™ (government contracting): https://winrove.com and https://app.winrove.com
+- OpsTicket™ (skills assessment and assessment-led recruiting): https://tryopsticket.com
 
 Firm site: https://itcustomsolution.com
 

@@ -2,7 +2,7 @@
 
 We help agencies and businesses buy IT equipment, support their teams and build software. Based in New York, we publish small tools for government contractors and IT delivery teams.
 
-[IT services](https://itcustomsolution.com/services) · [Work with us](https://itcustomsolution.com/contact) · [Winrove](https://winrove.com/) · [OpsTicket](https://tryopsticket.com/)
+[IT services](https://itcustomsolution.com/services) · [Work with us](https://itcustomsolution.com/contact) · [Winrove™](https://winrove.com/) · [OpsTicket™](https://tryopsticket.com/)
 
 ## Choose a starting point
 
@@ -23,20 +23,20 @@ We help agencies and businesses buy IT equipment, support their teams and build 
 
 ## Release references
 
-This release snapshot dates to **31 October 2026**. Check the repository and registry for current versions, setup instructions and limitations.
+These versions were checked on **23 December 2026**. Check the repository and registry for current versions, setup instructions and limitations.
 
 | Project | Published evidence | Runtime / license |
 | --- | --- | --- |
 | approval-gate-mcp | [GitHub v0.4.1](https://github.com/itcustomsolution/approval-gate-mcp/releases/tag/v0.4.1) · [npm 0.4.1](https://www.npmjs.com/package/@itcustomsolution/approval-gate-mcp/v/0.4.1) | Node.js 22+ · [MIT](https://github.com/itcustomsolution/approval-gate-mcp/blob/master/LICENSE) |
 | sam-gov-mcp | [GitHub v0.2.1](https://github.com/itcustomsolution/sam-gov-mcp/releases/tag/v0.2.1) · [npm 0.2.1](https://www.npmjs.com/package/@itcustomsolution/sam-gov-mcp/v/0.2.1) | Node.js 22+ · [MIT](https://github.com/itcustomsolution/sam-gov-mcp/blob/main/LICENSE) |
-| task-handoff-check | [GitHub v0.1.1](https://github.com/itcustomsolution/task-handoff-check/releases/tag/v0.1.1) · [PyPI 0.1.1](https://pypi.org/project/task-handoff-check/0.1.1/) | Python 3.10+ · [MIT](https://github.com/itcustomsolution/task-handoff-check/blob/main/LICENSE) |
-| delivery-evidence-check | [GitHub v0.2.0](https://github.com/itcustomsolution/delivery-evidence-check/releases/tag/v0.2.0) · [PyPI 0.2.0](https://pypi.org/project/delivery-evidence-check/0.2.0/) | Python 3.10+ · [MIT](https://github.com/itcustomsolution/delivery-evidence-check/blob/main/LICENSE) |
-| bid-deadline-check | [GitHub v0.2.0](https://github.com/itcustomsolution/bid-deadline-check/releases/tag/v0.2.0) · [PyPI 0.2.0](https://pypi.org/project/bid-deadline-check/0.2.0/) | Python 3.10+ · [MIT](https://github.com/itcustomsolution/bid-deadline-check/blob/main/LICENSE) |
+| task-handoff-check | [GitHub v0.1.3](https://github.com/itcustomsolution/task-handoff-check/releases/tag/v0.1.3) · [PyPI 0.1.3](https://pypi.org/project/task-handoff-check/0.1.3/) | Python 3.10+ · [MIT](https://github.com/itcustomsolution/task-handoff-check/blob/main/LICENSE) |
+| delivery-evidence-check | [GitHub v0.2.2](https://github.com/itcustomsolution/delivery-evidence-check/releases/tag/v0.2.2) · [PyPI 0.2.2](https://pypi.org/project/delivery-evidence-check/0.2.2/) | Python 3.10+ · [MIT](https://github.com/itcustomsolution/delivery-evidence-check/blob/main/LICENSE) |
+| bid-deadline-check | [GitHub v0.2.2](https://github.com/itcustomsolution/bid-deadline-check/releases/tag/v0.2.2) · [PyPI 0.2.2](https://pypi.org/project/bid-deadline-check/0.2.2/) | Python 3.10+ · [MIT](https://github.com/itcustomsolution/bid-deadline-check/blob/main/LICENSE) |
 | govcon-smallbiz-toolkit | [Source checklists and packaging checks](https://github.com/itcustomsolution/govcon-smallbiz-toolkit). No tagged release at this date | Markdown and Python for packaging checks · [MIT](https://github.com/itcustomsolution/govcon-smallbiz-toolkit/blob/master/LICENSE) |
 
 ## Services and products
 
-[Winrove](https://winrove.com/) helps government contractors organize opportunities, proposal requirements and delivery records. [OpsTicket](https://tryopsticket.com/) gives IT candidates a place to practice support tasks and hiring teams a way to review their work.
+[Winrove™](https://winrove.com/) helps government contractors organize opportunities, proposal requirements and delivery records. [OpsTicket™](https://tryopsticket.com/) gives IT candidates a place to practice support tasks and hiring teams a way to review their work.
 
 For a slow handoff, start with an [IT workflow review](https://itcustomsolution.com/practices/consulting). For a government opportunity, explore [pursuit and teaming](https://itcustomsolution.com/practices/bid-pursuit-teaming).
 
