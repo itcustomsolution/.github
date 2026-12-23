@@ -16,10 +16,10 @@ mkdir itc-tools-demo
 cd itc-tools-demo
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install 'task-handoff-check==0.1.1' 'delivery-evidence-check==0.2.0'
+python -m pip install 'task-handoff-check==0.1.3' 'delivery-evidence-check==0.2.2'
 ```
 
-Installation downloads packages. The checks themselves work locally without network calls. Release evidence: [task-handoff-check v0.1.1](https://github.com/itcustomsolution/task-handoff-check/releases/tag/v0.1.1) and [delivery-evidence-check v0.2.0](https://github.com/itcustomsolution/delivery-evidence-check/releases/tag/v0.2.0). Both are MIT licensed.
+Installation downloads packages. The checks themselves work locally without network calls. Release evidence: [task-handoff-check v0.1.3](https://github.com/itcustomsolution/task-handoff-check/releases/tag/v0.1.3) and [delivery-evidence-check v0.2.2](https://github.com/itcustomsolution/delivery-evidence-check/releases/tag/v0.2.2). Both are MIT licensed.
 
 ## 2. Create a fictional file and a handoff
 
